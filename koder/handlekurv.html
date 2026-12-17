@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <title>Handlekurv</title>
+    <link rel="stylesheet" href="yff.css">
+</head>
+<body>
+
+<header>
+    <h1>Handlekurv</h1>
+    <a href="yff.html">Tilbake til butikken</a>
+</header>
+
+<main>
+    <div class="handlekurv">
+        <h2>Dine produkter</h2>
+        <div id="kurv"></div>
+    </div>
+
+    <div class="sammendrag">
+        <h2>Bestillingssammendrag</h2>
+        <p>Antall varer: <span id="antallvarer">0</span></p>
+        <p>Frakt: Gratis</p>
+        <hr>
+        <h2>Totalt: <span id="total">0</span> kr</h2>
+        <button onclick="bestill()">Bestill</button>
+    </div>
+</main>
+
+<script src="yff.js"></script>
+</body>
+</html>

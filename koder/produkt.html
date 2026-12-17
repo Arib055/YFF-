@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <title>Produkt</title>
+    <link rel="stylesheet" href="yff.css">
+</head>
+<body>
+
+<header>
+    <h1>Julebutikken</h1>
+    <a href="yff.html">Tilbake til butikken</a>
+    <a class="kurvknapp" href="handlekurv.html">Handlekurv (<span id="antallvarer">0</span>)</a>
+</header>
+
+<main>
+    <div class="produktside">
+        <img id="bilde">
+        <div class="produktinfo">
+            <p class="kategori">LEGO / Juleprodukter</p>
+            <h1 id="navn"></h1>
+            <p>Et flott LEGO-sett til jul.</p>
+            <h2 id="pris"></h2>
+            <p class="lager">På lager</p>
+            <hr>
+            <label>Antall:</label>
+            <select id="antall">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+            </select>
+            <button class="kjopknapp" onclick="kjopProdukt()">Legg i handlekurv</button>
+            <div class="levering">
+                <p>Gratis frakt</p>
+                <p>Levering innen 2–5 virkedager</p>
+                <p>30 dagers åpent kjøp</p>
+            </div>
+        </div>
+    </div>
+</main>
+
+<script src="yff.js"></script>
+</body>
+</html>
